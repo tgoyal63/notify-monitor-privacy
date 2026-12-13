@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Notify Monitor Privacy Policy · Goyal Builds</title>
+<style>
+:root { color-scheme: light dark; --paper: #fff; --type: #1b2535; --accent:#204f99; --line:#dce4f1 }
+@media (prefers-color-scheme:dark) { :root { --paper:#151a22; --type:#e2e9f4; --accent:#a6c7ff; --line:#3a465a } }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--type); font: 1.0625rem/1.65 system-ui,sans-serif; border-top:6px solid var(--accent) }
+main { max-width:47rem; padding:clamp(1.25rem,5vw,3rem) 1.25rem 5rem; margin:auto }
+h1,h2 { line-height:1.2; text-wrap:balance; letter-spacing:-.025em }
+h1 { font-size:clamp(2rem,6vw,2.75rem); margin:0 0 .5rem }
+h2 { font-size:1.45rem; border-top:1px solid var(--line); margin:2rem 0 .75rem; padding-top:1.75rem }
+a { color:var(--accent); overflow-wrap:anywhere; text-underline-offset:.17em }
+p { margin:.75rem 0 }
+</style></head>
+<body>
+<main>
+<h1>Notify Monitor Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 13, 2026</p>
+
+<h2>What the app accesses</h2>
+<p>Notify Monitor uses Android notification-listener access only after you grant both the in-app privacy consent and Android special access. Android supplies notifications in the background, including when the app is closed. Notify Monitor checks the source package first. Only for sources selected in enabled rules does it parse the app label, notification identifier, time, title and message text. Notification matching happens on your device.</p>
+<p>The app does not request SMS, call-log, contacts, phone-state, phone-number, broad installed-package inventory, advertising, or precise location permissions. After you consent, launchable source applications are listed through Android LauncherApps so you can select a source.</p>
+
+<h2>What is sent</h2>
+<p>Every forwarded notification includes the source app name or, if unavailable, its package name. You choose whether to include the matching title and body. Redaction of likely one-time codes is optional and can miss sensitive text. Selected content is sent over HTTPS only to Discord or Telegram destinations that you configure. Those services process delivered messages under their own terms and privacy policies. People with access to the destination may see, save or share messages. Delivery uses your Discord webhook or Telegram bot token and chat ID. A destination test sends sample text. Deleting local data cannot remove messages already delivered or recall a request in progress.</p>
+
+<h2>Storage and retention</h2>
+<p>Destination credentials and queued notification content are encrypted on-device with an Android Keystore key. The app masks saved credentials in the interface. Activity stores source label, automation, destination, delivery status, response code, and time, but never the complete notification body.</p>
+<p>Queued content is deleted after a terminal delivery result. Pending deliveries become eligible for deletion after seven days. Privacy cleanup requires no network and runs periodically and whenever delivery processing or app initialization occurs. Free activity is visible for seven days. Pro activity is capped at 10,000 entries for device safety. App storage is excluded from Android backup and device transfer.</p>
+
+<p>Rules, including text filters, are stored locally. The app uses hashes of notification and rule details to avoid duplicate deliveries and periodically removes hashes older than seven days. If you share an encrypted export, it contains your rules, destination credentials and theme. Protect the passphrase and share the export only with people you trust. Copies outside the app remain until you delete them separately. Imported rules and destinations start disabled. Verify the destination before enabling a rule.</p>
+
+<h2>Payments and app services</h2>
+<p>Google Play Billing processes optional Pro subscriptions. Google may receive purchase and device information under the Google Play privacy policy. The app checks purchases with Google Play and stores your access status and verification time locally. Deleting app data or uninstalling does not cancel a subscription. Manage subscriptions in Google Play. The app includes no advertising SDK, account system, cloud synchronization, or Notify Monitor analytics backend.</p>
+
+<h2>Your controls</h2>
+<p>You can disable individual automations or destinations, withdraw in-app consent, revoke notification access in Android settings, or use Delete all data in Settings. Revoking Android access stops new notifications. Previously queued messages may still be sent. Pausing monitoring in the app also clears the queue. A request already in progress may still reach its destination. Delete all data removes local automations, destinations, queued content, activity, preferences, and the app encryption key. You can also uninstall the app to remove its local data.</p>
+
+<h2>Children and changes</h2>
+<p>Notify Monitor is a general-audience utility and is not directed to children. If this policy changes, the effective date above will be updated and material changes will be disclosed through the app or store listing as appropriate.</p>
+
+<h2>Contact</h2>
+<p>Goyal Builds publishes Notify Monitor. For support, privacy questions or requests, email <a href="mailto:tushargoyal.dev@gmail.com">tushargoyal.dev@gmail.com</a>.</p>
+</main>
+</body>
+</html>
